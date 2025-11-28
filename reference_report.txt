@@ -1,0 +1,136 @@
+COLLEGE FAQ CHATBOT 
+Dept. of CSE-AI    |    Page 1 
+Title: College FAQ Chatbot Using NLP and Sentence 
+Transformers 
+ 
+Abstract: 
+This project presents a College  FAQ Chatbot developed using Natural Language 
+Processing (NLP) techniques. The chatbot automates the process of responding to 
+commonly asked student queries related to courses, fees, hostel facilities, admissions, 
+placements, and general college informatio n. Using sentence -transformer models, the 
+chatbot identifies the semantic meaning of a user’s query and returns the most relevant 
+answer from a predefined dataset. The system is deployed using Streamlit, providing a 
+simple and interactive user interface. T he primary objective of this project is to reduce 
+the manual workload on administrative staff and to offer students instant access to 
+important college-related information. 
+1. Introduction 
+With the increasing number of student queries received by education al institutions, 
+managing and responding to all inquiries manually becomes time -consuming and 
+inefficient. A chatbot designed for answering frequently asked questions (FAQ) serves as 
+an effective technological solution. Chatbots have become a crucial compo nent in 
+modern automated support systems due to their ability to understand natural language and 
+provide instant responses. 
+This project focuses on building an intelligent chatbot specifically tailored for college -
+related FAQs. By leveraging NLP and semant ic search, the chatbot can interpret user 
+queries beyond simple keyword matching. The combination of Python, Streamlit, and 
+sentence-transformers provides an efficient, lightweight, and scalable solution suitable 
+for college websites, enquiry desks, or student portals. 
+ 
+
+COLLEGE FAQ CHATBOT 
+Dept. of CSE-AI    |    Page 2 
+2. Problem Statement 
+Students frequently ask similar questions, causing delays in support. Traditional rule -
+based chatbots fail to understand variations in phrasing. There is a need for a chatbot that 
+understands natural language and retrieves correct answers even when asked differently. 
+3. Objectives 
+- To develop an NLP-based chatbot for college FAQ automation 
+- To use Sentence Transformer embeddings for semantic understanding 
+- To design a simple and appealing user interface using Streamlit 
+- To allow the system to handle rephrased user queries effectively 
+4. Methodology 
+4.1 Dataset Preparation 
+A structured CSV file was created containing commonly asked college FAQs. The 
+dataset includes fields such as question and answer. 
+4.2 NLP Model Selection 
+The model sentence-transformers/all-MiniLM-L6-v2 was selected because: 
+ It is lightweight 
+ Fast in execution 
+ Provides high-quality embeddings 
+ Works well for semantic similarity tasks 
+4.3 Preprocessing 
+ All questions and answers were cleaned. 
+
+COLLEGE FAQ CHATBOT 
+Dept. of CSE-AI    |    Page 3 
+ Text embeddings were generated for every answer in the dataset. 
+4.4 Semantic Matching 
+When a user asks a question: 
+1. Convert input into an embedding 
+2. Compare with stored embeddings 
+3. Calculate cosine similarity 
+4. Pick the most relevant answer 
+4.5 Frontend Design 
+Streamlit is used to create: 
+ Input box 
+ Output area 
+ Attractive background and layout 
+ Developer credit footer 
+4.6 Testing 
+Multiple queries with similar meaning were tested, such as: 
+ “What is the fee?” 
+ “Tell me about course fees” 
+ “How much should I pay every year? ” 
+All returned the same correct answer. 
+ 
+ 
+
+COLLEGE FAQ CHATBOT 
+Dept. of CSE-AI    |    Page 4 
+5. System Architecture 
+The chatbot architecture consists of: 
+5.1 User Interface 
+ Built with Streamlit 
+ Accepts user queries 
+ Displays responses 
+5.2 NLP Processing Layer 
+ Sentence-transformer model encodes text 
+ Computes similarity 
+ Retrieves best match 
+5.3 Data Layer 
+ CSV file storing FAQ questions and answers 
+ Easy to modify, expand, or update 
+5.4 Backend Logic 
+ Python code for reading CSV 
+ Embedding generation 
+ Semantic search 
+ Matching and returning answers 
+6. Technologies Used 
+- Python 
+- Pandas 
+
+COLLEGE FAQ CHATBOT 
+Dept. of CSE-AI    |    Page 5 
+- Sentence Transformers 
+- PyTorch 
+- Streamlit 
+- NumPy 
+7. Code Implementation (Summary) 
+The chatbot loads FAQ data, creates embeddings, takes user input, computes similarity 
+scores, and returns the best matched answer. 
+8. Results 
+The chatbot accurately responds to various rephrased questions like: 
+- “What is the fee?” 
+- “How much should I pay for college?” 
+- “Tell me about hostel facilities.” 
+ 
+
+
+COLLEGE FAQ CHATBOT 
+Dept. of CSE-AI    |    Page 6 
+9. Advantages 
+- Instant automated support 
+- High accuracy through semantic matching 
+- Easy to update dataset 
+- User-friendly interface 
+10. Conclusion 
+The College FAQ Chatbot successfully automates common queries using NLP. It 
+demonstrates effective use of sentence embeddings and similarity matching. This system 
+can be expanded with voice support or chatbot integration on college websites. 
+11. Future Scope 
+- Voice-based Q&A 
+- Multi-language support 
+- Integration with college website 
+- AI-powered document search 
+ 
+ 

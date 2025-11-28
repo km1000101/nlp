@@ -1,0 +1,69 @@
+[
+  {
+    "tag": "greeting",
+    "patterns": [
+      "Hi",
+      "Hello",
+      "Hey",
+      "Good morning",
+      "Good evening",
+      "What's up"
+    ],
+    "responses": [
+      "Hello! How can I help you today?",
+      "Hi there, what can I do for you?",
+      "Hey! Ask me anything about this demo chatbot."
+    ]
+  },
+  {
+    "tag": "goodbye",
+    "patterns": [
+      "Bye",
+      "Goodbye",
+      "See you later",
+      "Talk to you later"
+    ],
+    "responses": [
+      "Goodbye! Have a great day.",
+      "See you later!",
+      "Bye! Come back anytime."
+    ]
+  },
+  {
+    "tag": "thanks",
+    "patterns": [
+      "Thanks",
+      "Thank you",
+      "That's helpful",
+      "Appreciate it"
+    ],
+    "responses": [
+      "You're welcome!",
+      "Glad I could help.",
+      "Anytime!"
+    ]
+  },
+  {
+    "tag": "about",
+    "patterns": [
+      "What can you do?",
+      "Who are you?",
+      "Tell me about yourself",
+      "What is this chatbot?"
+    ],
+    "responses": [
+      "I'm a simple NLTK-powered demo chatbot that recognizes intents using a Naive Bayes classifier.",
+      "I'm a basic conversational agent built with Flask, NLTK tokenization, lemmatization, and a Bag-of-Words model."
+    ]
+  },
+  {
+    "tag": "fallback",
+    "patterns": [],
+    "responses": [
+      "I'm not sure I understand, could you rephrase that?",
+      "I didn't quite catch that. Can you try asking in a different way?"
+    ]
+  }
+]
+
+
